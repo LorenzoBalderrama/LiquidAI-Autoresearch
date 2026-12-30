@@ -1,0 +1,20 @@
+app: phone-assistant
+tools: .cache/phone/tools.json
+sandbox: .cache/phone/mocks.py
+checks: .cache/phone/scoring.json
+heldout: .cache/phone/test_unseen.parquet
+seeds: .cache/phone/train.parquet
+model: LiquidAI/LFM3-1.7B
+backend:
+  inference: transformers
+  training: trl
+loop:
+  tasks_per_round: 200
+  max_rounds: 50
+  time_limit_hours: 8
+  patience: 3
+  replay_size: 128
+gate:
+  metric: task_completion
+  min_gain: 0.0
+  max_regression: 0.02

@@ -1,0 +1,2 @@
+{"request":"Reserve Maple for 4 on 2027-04-21","expected_calls":[{"name":"book_room","arguments":{"room":"Maple","date":"2027-04-21","seats":4}}]}
+{"request":"Leave a normal note for Pat saying Lunch is here","expected_calls":[{"name":"leave_note","arguments":{"recipient":"Pat","message":"Lunch is here","priority":"normal"}}]}

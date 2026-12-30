@@ -1,0 +1,10 @@
+[
+ {"group":"instructions","prompt":"Return JSON only. Set verdict to PASS in lowercase. Use no other keys.","answer":{"verdict":"pass"}},
+ {"group":"instructions","prompt":"Return a JSON array with exactly three copies of the string OK.","answer":["OK","OK","OK"]},
+ {"group":"instructions","prompt":"Return the strings red, blue, green in reverse order as a JSON array only.","answer":["green","blue","red"]},
+ {"group":"instructions","prompt":"Return a JSON object with only the key valid set to the boolean false.","answer":{"valid":false}},
+ {"group":"structured","prompt":"Extract JSON with keys city and count. Two seats in Lima. Use an integer.","answer":{"city":"Lima","count":2}},
+ {"group":"structured","prompt":"Extract name and paid into JSON. Noor has paid. Use a boolean for paid.","answer":{"name":"Noor","paid":true}},
+ {"group":"structured","prompt":"Extract the order ID as JSON with a single string key id. Order 0073 is pending.","answer":{"id":"0073"}},
+ {"group":"structured","prompt":"Return JSON with key items containing the shopping list in order. Buy tea and oats.","answer":{"items":["tea","oats"]}}
+]

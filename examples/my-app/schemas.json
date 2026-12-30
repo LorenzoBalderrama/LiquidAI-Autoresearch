@@ -1,0 +1,62 @@
+[
+  {
+    "type": "function",
+    "function": {
+      "name": "book_room",
+      "description": "Reserve a meeting room",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "room": {
+            "type": "string"
+          },
+          "date": {
+            "type": "string",
+            "format": "date"
+          },
+          "seats": {
+            "type": "integer",
+            "minimum": 1
+          }
+        },
+        "required": [
+          "room",
+          "date",
+          "seats"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "leave_note",
+      "description": "Leave a note",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "recipient": {
+            "type": "string"
+          },
+          "message": {
+            "type": "string"
+          },
+          "priority": {
+            "type": "string",
+            "enum": [
+              "normal",
+              "high"
+            ]
+          }
+        },
+        "required": [
+          "recipient",
+          "message",
+          "priority"
+        ],
+        "additionalProperties": false
+      }
+    }
+  }
+]

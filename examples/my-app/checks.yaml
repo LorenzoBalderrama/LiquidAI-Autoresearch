@@ -1,0 +1,2 @@
+book_room: {room: name, date: date, seats: number}
+leave_note: {recipient: name, message: text, priority: exact}

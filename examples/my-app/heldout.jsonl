@@ -1,0 +1,3 @@
+{"request":"On March 7, 2028 I need space for eight people in Cedar.","expected_calls":[{"name":"book_room","arguments":{"room":"Cedar","date":"2028-03-07","seats":8}}]}
+{"request":"Tell Alex Reed ‘The van arrived’ with high priority.","expected_calls":[{"name":"leave_note","arguments":{"recipient":"Alex Reed","message":"The van arrived","priority":"high"}}]}
+{"request":"Can you switch off the lights?","expected_calls":[]}
